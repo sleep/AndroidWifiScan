@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wifi Scan</string>
+    <color name="launcher_ground">#E6EEF2</color>
+    <style name="Theme.WifiScan" parent="android:Theme.Material.NoActionBar" />
+</resources>
